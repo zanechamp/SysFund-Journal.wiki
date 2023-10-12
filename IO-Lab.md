@@ -1,0 +1,2 @@
+For this lab I went through and examined the locational management of different processes. (i.e the port range for the keyboard input)
+I also analyzed a graph that monitored the performance of various system utilities.
