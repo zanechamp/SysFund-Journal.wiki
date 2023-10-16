@@ -1,4 +1,4 @@
-In this lab, we used several analyitic tools:
+In this lab, we used several analytic tools:
   iotop
   iostat
   ioping
