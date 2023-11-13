@@ -1,0 +1,3 @@
+We used the The Sleuth Kit for this lab. I was able to parse through an image file very quickly. I found deleted files, files of specific types, and files with incorrect extensions. This lab did a great job as a whole showing the basics of digital forensics. I learned in class about the basic procedure, and in this lab I saw how easy it is to find ANY file on a system.
+
+The lab work was fairly easy, and I didn't encounter any issues while completing it. It was mostly just issuing basic commands from TSK, and piping the output through grep. I did think it was cool that we could tell a .jpg file wasn't actually a jpg due to its microsoft word signature.
